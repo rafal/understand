@@ -1,0 +1,12 @@
+{
+  "name": "understand",
+  "version": "0.1.0",
+  "description": "Socratic tutoring with a persistent, indefinitely deepening understanding tree that survives context compaction.",
+  "keywords": ["learning", "tutor", "socratic", "spaced-repetition"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "understand",
+    "shortDescription": "Socratic tutor that tracks what you understand as a growing tree",
+    "category": "Productivity"
+  }
+}

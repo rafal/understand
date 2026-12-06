@@ -1,0 +1,14 @@
+{
+  "name": "understand-tutor",
+  "owner": {
+    "name": "understand"
+  },
+  "description": "Personal Socratic tutor that tracks understanding as a growing tree.",
+  "plugins": [
+    {
+      "name": "understand",
+      "source": "./",
+      "description": "Socratic tutoring with a persistent, indefinitely deepening understanding tree that survives context compaction."
+    }
+  ]
+}

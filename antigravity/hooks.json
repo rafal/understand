@@ -1,0 +1,7 @@
+{
+  "understand-tutor": {
+    "PreInvocation": [
+      { "type": "command", "command": "python3 \"__UNDERSTAND_HOOK__\"", "timeout": 10 }
+    ]
+  }
+}

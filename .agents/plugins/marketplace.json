@@ -1,0 +1,12 @@
+{
+  "name": "understand-tutor",
+  "interface": { "displayName": "understand" },
+  "plugins": [
+    {
+      "name": "understand",
+      "source": { "source": "local", "path": "./" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}
