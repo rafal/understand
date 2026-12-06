@@ -133,7 +133,9 @@ Antigravity a fake of its Google endpoints in `tests/antigravity_live.py`.
   `CODEX_THREAD_ID`, which the tutor records to recognise the thread.
 - Sync, `NetworkSync` in the unit tests: two computers with separate homes, git config
   and generated names share progress through a git server over TCP, both ways, including
-  a spell offline. GitHub itself, and SSH or HTTPS logins, were not tried.
+  a spell offline. Once by hand through a private GitHub repo over HTTPS with the GitHub
+  CLI as credential helper: a fresh clone of the engine with no git identity and this
+  computer's store each received the other's change. SSH logins were not tried.
 - OpenCode 2.4.3, `tests/opencode_live.py`: a real `opencode serve` session. The skill is
   discovered and offered, loading it gives the model its folder, the plugin loads, the
   reminder appears once the CLI's marker is in a tool result, and the brief reaches the
